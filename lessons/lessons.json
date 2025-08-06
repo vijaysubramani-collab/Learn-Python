@@ -1,0 +1,124 @@
+{
+  "lessons": [
+    {
+      "id": "01",
+      "title": "01. Your First Program",
+      "file": "01_first_program.py",
+      "description": "Learn how to print messages and write comments"
+    },
+    {
+      "id": "02",
+      "title": "02. Making Variables",
+      "file": "02_making_variables.py",
+      "description": "Store information in labeled boxes"
+    },
+    {
+      "id": "03",
+      "title": "03. Working with Numbers",
+      "file": "03_working_with_numbers.py",
+      "description": "Use Python like a calculator"
+    },
+    {
+      "id": "04",
+      "title": "04. Playing with Text",
+      "file": "04_playing_with_text.py",
+      "description": "Join text and change case"
+    },
+    {
+      "id": "05",
+      "title": "05. Making Lists",
+      "file": "05_making_lists.py",
+      "description": "Store multiple items together"
+    },
+    {
+      "id": "06",
+      "title": "06. Counting and Repeating",
+      "file": "06_counting_and_repeating.py",
+      "description": "Use for loops to repeat actions"
+    },
+    {
+      "id": "07",
+      "title": "07. Making Decisions",
+      "file": "07_making_decisions.py",
+      "description": "Programs that make choices with if"
+    },
+    {
+      "id": "08",
+      "title": "08. Getting User Input",
+      "file": "08_getting_user_input.py",
+      "description": "Make interactive programs"
+    },
+    {
+      "id": "09",
+      "title": "09. Working with Functions",
+      "file": "09_functions.py",
+      "description": "Create reusable code blocks"
+    },
+    {
+      "id": "10",
+      "title": "10. File Fun",
+      "file": "10_file_fun.py",
+      "description": "Write to and read from files"
+    },
+    {
+      "id": "11",
+      "title": "11. Dictionaries",
+      "file": "11_dictionaries.py",
+      "description": "Store information in pairs"
+    },
+    {
+      "id": "12",
+      "title": "12. While Loops",
+      "file": "12_while_loops.py",
+      "description": "Keep going until something happens"
+    },
+    {
+      "id": "13",
+      "title": "13. String Magic",
+      "file": "13_string_magic.py",
+      "description": "Cool tricks with text"
+    },
+    {
+      "id": "14",
+      "title": "14. Random Fun",
+      "file": "14_random_fun.py",
+      "description": "Add unpredictability to programs"
+    },
+    {
+      "id": "15",
+      "title": "15. Error Handling",
+      "file": "15_error_handling.py",
+      "description": "Handle mistakes gracefully"
+    },
+    {
+      "id": "16",
+      "title": "16. Classes and Objects",
+      "file": "16_classes_and_objects.py",
+      "description": "Create blueprints for objects"
+    },
+    {
+      "id": "17",
+      "title": "17. Working with Time",
+      "file": "17_working_with_time.py",
+      "description": "Handle dates and times"
+    },
+    {
+      "id": "18",
+      "title": "18. Making Simple Games",
+      "file": "18_making_simple_games.py",
+      "description": "Build fun games with Python"
+    },
+    {
+      "id": "19",
+      "title": "19. File Organization",
+      "file": "19_file_organization.py",
+      "description": "Organize code and work with JSON"
+    },
+    {
+      "id": "20",
+      "title": "20. Your Python Journey",
+      "file": "20_python_journey.py",
+      "description": "Celebrate your progress!"
+    }
+  ]
+}
